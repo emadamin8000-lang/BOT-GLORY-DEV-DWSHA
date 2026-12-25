@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "7e09422b2a2ed709999fa909085d767d3d1d2bb9302c88a863cab5a298d9792b",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1798179413.6253145
+  },
+  "dwsha_glory": {
+    "password": "fc51fcc56da8b2093aca0e9748f9bb6ee40f445c9e53695d66a1211e54fed494",
+    "is_admin": false,
+    "credits": 0,
+    "guilds": [],
+    "created": 1798179471.6769648
+  }
+}
